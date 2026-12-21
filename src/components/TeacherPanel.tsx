@@ -545,7 +545,7 @@ export function TeacherPanel({
           />
           <div className="min-w-0">
             <p className="text-xs font-semibold text-ink-muted">
-              {currentUser.role === 'admin' ? 'Administrator' : 'Guru'} · {currentUser.username} · {data.settings.namaSekolah}
+              {currentUser.role === 'admin' ? 'Administrator' : 'Guru'} · {currentUser.username} ·    {data?.settings?.namaSekolah || 'SD Negeri Harapan Nusantara'}
             </p>
             <h1 className="font-display text-2xl sm:text-3xl font-bold text-ink truncate">
               Halo, {currentUser.nama}
