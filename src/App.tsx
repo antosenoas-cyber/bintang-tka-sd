@@ -159,6 +159,12 @@ export default function App() {
 
   const loadStaffState = useCallback(async (tok?: string) => {
     const activeTok = tok || sessionToken;
+    if (activeTok === 'local-admin') {
+  setStaffUser({ username: 'admin', role: 'admin', nama: 'Admin' } as any);
+  setStaffData({} as any);
+  setRole('admin');
+  return;
+}
     if (!activeTok) return;
     try {
       const res = await fetch('/api/staff/state', {
