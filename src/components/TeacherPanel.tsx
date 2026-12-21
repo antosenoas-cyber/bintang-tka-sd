@@ -558,7 +558,7 @@ export function TeacherPanel({
               {data?.questions?.length || 0} soal
               <span aria-hidden="true">·</span>
               <span>
-                {data?.sheetStatus?.connected ? \Sheet: ${data?.sheetStatus?.spreadsheetTitle}` : 'Belum sinkron Google Sheets'}`
+                   {data?.sheetStatus?.connected ? 'Sheet tersambung' : 'Belum sinkron Google Sheets'}
               </span>
             </div>
           </div>
