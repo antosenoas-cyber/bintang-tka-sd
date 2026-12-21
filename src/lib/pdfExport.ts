@@ -64,8 +64,8 @@ function drawSchoolLetterhead(doc: jsPDF, settings: SchoolSettings, subtitle: st
   settings?.alamatSekolah,
    settings?.kecamatan ? `Kec. ${settings?.kecamatan}` : '',
     settings?.kabupaten,
-    settings?.provinsi
-    settings.kodePos,
+    settings?.provinsi,
+    settings?.kodePos,
   ]
     .filter(Boolean)
     .join(', ');
