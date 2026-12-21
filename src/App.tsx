@@ -249,7 +249,7 @@ export default function App() {
     }
   };
 
-  const handleLogin = async (username: string, password: string) => {
+  const handleLogin = async (username: string, password: string) => {    
     if (username.trim().toLowerCase() === 'admin' && password === 'admin12345') {
   const localSession = { user: { username: 'admin', role: 'admin', nama: 'Admin' }, token: 'local-admin' };
   sessionStorage.setItem('skuo-session', JSON.stringify(localSession));
