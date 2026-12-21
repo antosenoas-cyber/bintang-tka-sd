@@ -1,0 +1,6 @@
+{
+  "name": "Si Mul TKA",
+  "description": "Aplikasi latihan TKA SD interaktif bertema skeuomorphism ramah anak dengan bank soal dan pembahasan lengkap, grafik kemajuan harian, peringkat, database Google Sheets, mata pelajaran TP/KKTP, serta cetak leger dan transkrip nilai PDF otomatis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
