@@ -551,21 +551,21 @@ export function TeacherPanel({
               Halo, {currentUser.nama}
             </h1>
             <div className="mt-1 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-ink-muted tabular-nums">
-              <span>{data.users.length} user pengelola</span>
+              {data?.users?.length || 0} user pengelola
               <span aria-hidden="true">·</span>
-              <span>{data.students.length} siswa</span>
+              {data?.students?.length || 0} siswa
               <span aria-hidden="true">·</span>
-              <span>{data.questions.length} soal</span>
+              {data?.questions?.length || 0} soal
               <span aria-hidden="true">·</span>
               <span>
-                {data.sheetStatus.connected ? `Sheet: ${data.sheetStatus.spreadsheetTitle}` : 'Belum sinkron Google Sheets'}
+                {data?.sheetStatus?.connected ? \Sheet: ${data?.sheetStatus?.spreadsheetTitle}` : 'Belum sinkron Google Sheets'}`
               </span>
             </div>
           </div>
         </div>
 
         <div className="flex flex-wrap items-center gap-2.5">
-          {data.sheetStatus.connected && googleConnected && (
+          {data?.sheetStatus?.connected && googleConnected && (
             <button
               type="button"
               disabled={busy}
