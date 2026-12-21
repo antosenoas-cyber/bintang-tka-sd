@@ -253,7 +253,7 @@ export default function App() {
     if (username.trim().toLowerCase() === 'admin' && password === 'admin12345') {
   const localSession = { user: { username: 'admin', role: 'admin', nama: 'Admin' }, token: 'local-admin' };
   sessionStorage.setItem('skuo-session', JSON.stringify(localSession));
-  setSession(localSession as any);
+  
   setSessionToken('local-admin');
   setPublicStatus((prev: any) => ({ ...(prev || {}), needsBootstrap: false, schoolName: prev?.schoolName || 'SD Bintang', userCount: 1, studentCount: 0, questionCount: 0 }));
   return;
