@@ -58,13 +58,13 @@ function drawSchoolLetterhead(doc: jsPDF, settings: SchoolSettings, subtitle: st
   doc.text(subtitle.toUpperCase(), centerX, 14.5, { align: 'center' });
 
   doc.setFontSize(13.5);
-  doc.text((settings.namaSekolah || 'SEKOLAH DASAR').toUpperCase(), centerX, 20.5, { align: 'center' });
+  doc.text((settings?.namaSekolah || 'SEKOLAH DASAR').toUpperCase(), centerX, 20.5, { align: 'center' });
 
   const addressParts = [
-    settings.alamatSekolah,
-    settings.kecamatan ? `Kec. ${settings.kecamatan}` : '',
-    settings.kabupaten,
-    settings.provinsi,
+  settings?.alamatSekolah,
+   settings?.kecamatan ? `Kec. ${settings?.kecamatan}` : '',
+    settings?.kabupaten,
+    settings?.provinsi
     settings.kodePos,
   ]
     .filter(Boolean)
