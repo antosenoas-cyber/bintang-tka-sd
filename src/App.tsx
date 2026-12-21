@@ -261,6 +261,9 @@ export default function App() {
   sessionStorage.setItem('skuo-session', JSON.stringify(localSession));
   
   setSessionToken('local-admin');
+      setStaffUser({ username: 'admin', role: 'admin', nama: 'Admin' } as any);
+setStaffData({} as any);
+setRole('admin' as any);
   setPublicStatus((prev: any) => ({ ...(prev || {}), needsBootstrap: false, schoolName: prev?.schoolName || 'SD Bintang', userCount: 1, studentCount: 0, questionCount: 0 }));
   return;
 }
