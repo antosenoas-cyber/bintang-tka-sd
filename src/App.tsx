@@ -355,9 +355,9 @@ setRole('admin' as any);
   };
 
   const activeSchoolLogo =
-    staffData?.settings?.logoUrl || studentData?.settings?.logoUrl || publicStatus.logoUrl || '';
+    staffData?.settings?.logoUrl || studentData?.settings?.logoUrl || publicStatus?.logoUrl || '';
   const activeSchoolName =
-    staffData?.settings?.namaSekolah || studentData?.settings?.namaSekolah || publicStatus.namaSekolah;
+    staffData?.settings?.namaSekolah || studentData?.settings?.namaSekolah || publicStatus?.namaSekolah;
 
   if (loadingStatus) {
     return (
